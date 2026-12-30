@@ -12,6 +12,14 @@ using Python, Tkinter and JSON file handling.
 Developed as Task 02 of the Python Developer Internship
 at Auspify Technologies.
 
+## 📥 Download Application
+
+[![Download TaskFlow Pro](https://img.shields.io/badge/Download-TaskFlow%20Pro-6366f1?style=for-the-badge&logo=windows)](https://github.com/vishal-hacks/TaskFlow-Pro/releases/latest)
+
+- Version: v1.0.0
+- Platform: Windows
+- No separate Python installation required.
+
 ## 📌 Project Overview
 
 TaskFlow Pro helps users organize their daily activities,
